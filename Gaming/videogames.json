@@ -1,0 +1,10 @@
+[ {
+  "title" : "Mario Kart",
+  "price" : 150000.0,
+  "platform" : "Nintendo Swich",
+  "stock" : 20,
+  "genre" : "Carreras",
+  "sizeGB" : 150.5,
+  "downloadPlatform" : "Nintendo Shop",
+  "displayInfo" : "Videojuego: Mario Kart | Plataforma: Nintendo Swich | Precio: $150000.0 (Digital) | Tamaño: 150.5GB | Plataforma de descarga: Nintendo Shop"
+} ]

@@ -1,0 +1,18 @@
+[ {
+  "id" : "2abe4bba-bd4e-4ba1-b958-ba8d14b432c5",
+  "videoGame" : {
+    "type" : "digital",
+    "title" : "Mario Kart",
+    "price" : 150000.0,
+    "platform" : "Nintendo Swich",
+    "stock" : 20,
+    "genre" : "Carreras",
+    "sizeGB" : 150.5,
+    "downloadPlatform" : "Nintendo Shop",
+    "displayInfo" : "Videojuego: Mario Kart | Plataforma: Nintendo Swich | Precio: $150000.0 (Digital) | Tamaño: 150.5GB | Plataforma de descarga: Nintendo Shop"
+  },
+  "quantity" : 3,
+  "unitPrice" : 155000.0,
+  "total" : 465000.0,
+  "saleDate" : [ 2026, 6, 6, 11, 48, 7, 32327300 ]
+} ]
